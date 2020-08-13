@@ -1,1 +1,1 @@
-Welcome to the remote-jobs-from-anywhere wiki!
+- [How to contribute to this project?](https://github.com/goleedev/remote-jobs-from-anywhere/wiki/How-to-contribute-to-this-project%3F)
