@@ -9,4 +9,4 @@
 7. Respond to any code review feedback.<br />
 <br />
 <br />
-| [Copyright](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
+[Copyright](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
