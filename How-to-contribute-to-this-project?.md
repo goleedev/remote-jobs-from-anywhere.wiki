@@ -9,5 +9,5 @@
 7. Respond to any code review feedback.<br />
 <br />
 <br />
-| Copyright
+| Copyright<br />
 [The beginner's guide to contributing to a GitHub project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
